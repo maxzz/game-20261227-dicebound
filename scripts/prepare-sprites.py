@@ -6,7 +6,7 @@ from pathlib import Path
 from PIL import Image
 root = Path(__file__).resolve().parents[1]
 for name in ['background', 'hero0', 'hero1', 'hero2', 'hero3', 'boss']:
-    image = Image.open(root / 'assets-originals' / f'{name}.png').convert('RGBA')
+    image = Image.open(root / 'src' / 'assets' / f'{name}.png').convert('RGBA')
     if name == 'background':
         image = image.resize((1280, 720), Image.Resampling.NEAREST)
     else:

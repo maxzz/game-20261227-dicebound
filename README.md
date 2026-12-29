@@ -50,11 +50,11 @@ src/
     hero0.json ... hero3.json
     boss.json
     branding.json         Exact branding brief and composition settings
+  assets/                 Original generated images, including both cover candidates
 public/
   style.css
   assets/                 Ready-to-use game sprites, background, icon and covers
   fonts/                  Bundled fonts and licenses
-assets-originals/         Original generated images, including both cover candidates
 scripts/dev.mjs
 scripts/prepare-sprites.py
 scripts/verify-package.mjs
