@@ -1,10 +1,10 @@
 # Verification report
 
 ## Standalone archive edition
-- Clean dependency install: `npm ci` passed.
-- TypeScript check and unminified esbuild compilation: passed.
-- `npm test`: **9 tests passed, 0 failed**.
-- `npm audit`: **0 reported vulnerabilities** at export time; future advisory results can change.
+- Clean dependency install: `pnpm install` passed.
+- TypeScript check and unminified Vite client build, plus server emit: passed.
+- `pnpm test`: **9 tests passed, 0 failed**.
+- `pnpm audit`: **0 reported vulnerabilities** at export time; future advisory results can change.
 - The initial ws version had reported advisories; it was updated to the audited version 8.23.4 and locked before packaging.
 - Server tests used real HTTP requests and WebSocket clients, including save reload after server restart.
 
@@ -25,4 +25,4 @@ The original hosted edition previously passed 19 tests, including platform metad
 No browser-rendering, mobile interaction, or measured frame-rate pass was completed. The hosted browser check stopped at required account sign-in. The standalone server is for localhost development, not production authentication. Gameplay limitations and chosen prototype rules are documented in README.md and design-decisions.md.
 
 ## Packaging
-Only authored game files, task artifacts, image/font assets and their licenses, and the new local server are included. No platform transport code, credentials, private instructions, internal tool logs, installed node_modules, personal saves, or git history are bundled. Run npm ci after extracting; this downloads dependencies specified by package-lock.json.
+Only authored game files, task artifacts, image/font assets and their licenses, and the new local server are included. No platform transport code, credentials, private instructions, internal tool logs, installed node_modules, personal saves, or git history are bundled. Run pnpm install after extracting; this downloads dependencies specified by pnpm-lock.yaml.

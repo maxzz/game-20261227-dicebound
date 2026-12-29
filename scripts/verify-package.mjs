@@ -14,7 +14,7 @@ for (const file of prompts) {
   }
 }
 for (const file of [
-  "package-lock.json",
+  "pnpm-lock.yaml",
   "src/game.ts",
   "src/client.ts",
   "src/server.ts",
@@ -22,10 +22,12 @@ for (const file of [
   "docs/conversation-transcript.md",
   "public/assets/icon.png",
   "public/fonts/fonts.css",
+  "index.html",
+  "vite.config.ts",
 ])
   await access(resolve(root, file));
 const css = await readFile(resolve(root, "public/style.css"), "utf8");
-const html = await readFile(resolve(root, "public/index.html"), "utf8");
+const html = await readFile(resolve(root, "index.html"), "utf8");
 assert.ok(!css.includes("fonts.googleapis.com"));
 assert.ok(!html.includes("cloudfront.net"));
 console.log(
