@@ -1,0 +1,18 @@
+{
+  "asset": "background",
+  "request": {
+    "model": "nano_banana_pro",
+    "prompt": "game background of ancient forest sanctuary, wide establishing view, moss-covered stone archways, distant teal forest, flat battle platform at bottom, warm fireflies. Chunky 16-bit pixel art with crisp square pixels and carefully stepped edges, compact heroic silhouettes with dark ink outlines and restrained interior shading. Environments use midnight navy and desaturated teal stone; heroes use warm ivory, amber, sea cyan and muted violet; threats use ember red and toxic gold highlights. Mysterious but welcoming fantasy atmosphere with warm torchlight against cool forest shadows. Strong foreground contrast, legible silhouettes and consistent flat frontal battle perspective across every asset. No characters, no UI elements, slightly muted detail so foreground game elements stay readable, soft depth layering.",
+    "resolution": "1k",
+    "aspect_ratio": "16:9"
+  },
+  "job_id": "23276008-e34d-4c12-98b3-3f6619bcdd2a",
+  "original_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Mf75yw2e6o1cj8xNc3S8pcW78W/hf_20261228_231303_23276008-e34d-4c12-98b3-3f6619bcdd2a.png",
+  "included_game_asset": "public/assets/background.png",
+  "postprocessing": {
+    "background_key": null,
+    "resampling": "nearest-neighbor",
+    "output_size": "1280x720",
+    "trim_transparent_edges": false
+  }
+}

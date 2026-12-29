@@ -1,0 +1,7 @@
+id,role,type,description,size/ratio,style line ref,source
+background,background,image,background,"(1280, 720)",plan.md Visual formula,generate
+hero0,sprite,image,hero0,"(126, 128)",plan.md Visual formula,generate
+hero1,sprite,image,hero1,"(108, 128)",plan.md Visual formula,generate
+hero2,sprite,image,hero2,"(117, 128)",plan.md Visual formula,generate
+hero3,sprite,image,hero3,"(107, 128)",plan.md Visual formula,generate
+boss,sprite,image,boss,"(204, 256)",plan.md Visual formula,generate

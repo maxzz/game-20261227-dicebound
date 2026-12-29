@@ -1,0 +1,18 @@
+{
+  "asset": "boss",
+  "request": {
+    "model": "nano_banana_pro",
+    "prompt": "game sprite of enormous thorn-antler tyrant, single monster, full body visible, centered, twisted ancient bark body, ember eyes, pale huge antlers, looming stance facing left. Chunky 16-bit pixel art with crisp square pixels and carefully stepped edges, compact heroic silhouettes with dark ink outlines and restrained interior shading. Environments use midnight navy and desaturated teal stone; heroes use warm ivory, amber, sea cyan and muted violet; threats use ember red and toxic gold highlights. Mysterious but welcoming fantasy atmosphere with warm torchlight against cool forest shadows. Strong foreground contrast, legible silhouettes and consistent flat frontal battle perspective across every asset. On a solid uniform bright green #00FF00 background, no shadows cast on the background, no ground plane, nothing cropped at the edges.",
+    "resolution": "1k",
+    "aspect_ratio": "1:1"
+  },
+  "job_id": "e83e7e04-0d25-48c0-a7ae-096e907d65d4",
+  "original_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Mf75yw2e6o1cj8xNc3S8pcW78W/hf_20261228_231306_e83e7e04-0d25-48c0-a7ae-096e907d65d4.png",
+  "included_game_asset": "public/assets/boss.png",
+  "postprocessing": {
+    "background_key": "#00FF00",
+    "resampling": "nearest-neighbor",
+    "output_size": "fit within 256x256",
+    "trim_transparent_edges": true
+  }
+}

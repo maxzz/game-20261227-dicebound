@@ -1,0 +1,26 @@
+{
+  "request": {
+    "route": "graphic",
+    "icon_style": "3d",
+    "icon_subject": "chunky pixel-art ivory twelve-sided fantasy die with a golden star rune",
+    "product_name": "Dicebound",
+    "scene_concept": "Pixel art fantasy spectacle: a giant ivory twelve-sided die tumbles between an antlered bark monster and four tiny heroic adventurers on the right of a ruined forest temple. Mossy archway, scattered amber sparks, cyan magical stream. Left half is open midnight teal stone. Chunky 16-bit pixel art with crisp square pixels and carefully stepped edges, compact heroic silhouettes with dark ink outlines and restrained interior shading. Environments use midnight navy and desaturated teal stone; heroes use warm ivory, amber, sea cyan and muted violet; threats use ember red and toxic gold highlights. Mysterious but welcoming fantasy atmosphere with warm torchlight against cool forest shadows. Strong foreground contrast, legible silhouettes and consistent flat frontal battle perspective across every asset.",
+    "icon_background": "midnight teal"
+  },
+  "scene_job_ids": [
+    "18638b5d-4815-44d5-8c74-fbcef01f5c58",
+    "76b62a3d-bc28-4240-8822-71e7d08fc6fe"
+  ],
+  "icon_job_id": "163f7505-64a8-4c45-af27-bb37fe93348b",
+  "final_composition": {
+    "title": "DICEBOUND",
+    "block_y": 0.29,
+    "breakout": false,
+    "cta_text": "",
+    "frame_color": "cream",
+    "icon_job_id": "163f7505-64a8-4c45-af27-bb37fe93348b",
+    "title_width": 0.48,
+    "scene_job_id": "18638b5d-4815-44d5-8c74-fbcef01f5c58"
+  },
+  "provenance_note": "Exact caller-supplied branding brief and settings. Provider-internal expansions are not part of the user-authored prompt record."
+}

@@ -1,0 +1,25 @@
+{
+  "name": "dicebound-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone local edition of Dicebound — Ruins of Fate",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "start": "node dist/server.js",
+    "dev": "npm run build && npm start",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "ws": "8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "@types/ws": "8.18.1",
+    "esbuild": "0.25.5",
+    "typescript": "5.8.3"
+  }
+}

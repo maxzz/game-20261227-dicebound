@@ -1,0 +1,14 @@
+{
+  "image_prompts": [
+    "background.json",
+    "hero0.json",
+    "hero1.json",
+    "hero2.json",
+    "hero3.json",
+    "boss.json"
+  ],
+  "other_assets": "branding.json",
+  "video_prompts": [],
+  "audio_prompts": [],
+  "note": "No videos, audio, 3D models or animation sheets were generated. UI graphics are code/CSS. All generated assets required for gameplay are included; regeneration is optional."
+}

@@ -1,0 +1,25 @@
+# Dicebound: Ruins of Fate
+## Profile — S
+Solo, turn-based, abstract dice allocation, squad agency versus system; authored boss with seeded dice and decks; finite victory/defeat; 5–10 minute encounters. Engagement: calculation and discovery. Desktop/mobile web, pointer/touch and native keyboard-focus controls. English. Event-driven UI, 5 visible actors; mobile draw budget 80, 16ms frame target. Worst scene: full party, boss, 5 cards and 8 dice.
+## Experience and pillars
+The player feels resourceful because every roll offers a different way to turn danger into advantage. Mechanics carry the experience; a ruined forest sanctuary frames the party's struggle, pixel silhouettes distinguish classes, deterministic server rules support reliable previews and resumable play.
+Players: one commanding four heroes. Goal: defeat the Thorn Tyrant. Actions: select die, assign ability/target, reorder, confirm, treat, choose Focus dice, inspect deck, restart. Rules: 2d12 descending, two distinct abilities, mutually exclusive tiers, fixed hero order. Resources: HP, statuses, two treatment supplies, knowledge. Conflict: telegraphed attacks followed by hidden consequences. Boundary: one encounter. Outcome: boss death or party defeat.
+## Laws and loops
+Short: allocate known dice. Medium: manage Bleed and anticipate intent. Long: retry with one of two permanent specializations per hero. Pattern 1: low-roll Bloodletting into transfer. Pattern 2: absorb before healing. Pattern 3: expose before exploit. Pattern 4: discard removal changes future reshuffles. Uncertainty: known random dice at turn horizon; hidden Aftermath at round horizon; build interaction at encounter horizon. Curve for both session/game: 6,4,7,5,8,10,3 (hook, learn, first attack, recover, exploit, final push, result).
+## Verbs, information, loops
+Assign is strong: healing targets friends, offense targets boss, removal targets discarded cards. All produce visible previews and lasting HP/status/deck changes. Reorder changes setup/payoff; treat removes danger at limited-use cost; inspect reveals public composition but not hidden order; confirm commits irreversible effects. Offensive Bleed positive loop countered by personal risk; healing negative feedback checked by recovery route. Open: HP, rolls, tiers, intent, deck composition/discards/removed. Hidden: draw order and RNG; Divination reveals next recipients. Setup seed is never sent to client.
+## Prototype choices
+All dice rolled together; hero order Cleric/Rogue/Witch/Knight. Assignment reversible until confirm; resolve chosen sequence. Dead heroes skipped, no revival. Bleed ticks after Aftermath, regeneration before Bleed; Bleed persists without decay, regen lasts 3 rounds. Boss Bleed persists. One shared 8-card boss deck, shuffled on exhaustion. 3 rotating boss intents, escalation after round 6. Focus rolls 3, player discards one. Two supplies remove all negative statuses from one living hero without spending a die. Two pre-encounter specializations per class remain fixed during encounter; no equipment inventory in initial prototype.
+## Thresholds fixed before prototype
+Route contrast at least 3 damage; two offensive routes positive; comeback restore >= 1/3 missing HP in prepared state; decision density >0 every hero; 20 legal distinct assignments; no blocked phase without continuation; 60fps target and smoke red below 45fps.
+## Prototype question
+Does low-roll status preparation plus a second distinct ability produce better offense than spending the same dice without exploiting the pattern?
+Prototype disposable analysis: three versions vary only transfer fraction; reference Bloodletting (8 damage, 5 Bleed) then transfer vs attack+foresight (8 damage); alternative expose+attack (12 damage). Recovery: 12 missing HP, burdened heal restores 7. Expected damage contrast >=3. Verify before production.
+## Visual formula
+Chunky 16-bit pixel art with crisp square pixels and carefully stepped edges, compact heroic silhouettes with dark ink outlines and restrained interior shading. Environments use midnight navy and desaturated teal stone; heroes use warm ivory, amber, sea cyan and muted violet; threats use ember red and toxic gold highlights. Mysterious but welcoming fantasy atmosphere with warm torchlight against cool forest shadows. Strong foreground contrast, legible silhouettes and consistent flat frontal battle perspective across every asset.
+## Assets
+One forest ruin background; four hero sprites (sea cleric, hooded rogue, blood witch, armored knight); one thorn antler boss. Heroes scale 1, boss 2.4. No audio in this initial silent prototype. Branding cover and icon additionally required.
+## Verification
+Determinism; ownership/ranges/duplicates/targets; Focus selection; transfers; hidden order; discard removal; death skip; full win/loss/restart; mobile overflow and keyboard focus; same room state in two tabs.
+## External review
+Fun, balance across long runs and actual low-end-device performance need player testing. No claims of production balance. Progression beyond the initial encounter remains future scope.
