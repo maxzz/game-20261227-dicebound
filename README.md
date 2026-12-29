@@ -56,7 +56,7 @@ public/
   assets/                 Ready-to-use game sprites, background, icon and covers
   fonts/                  Bundled fonts and licenses
 scripts/dev.mjs
-scripts/prepare-sprites.py
+scripts/prepare-sprites.mjs
 scripts/verify-package.mjs
 tests/                    Rules and HTTP/WebSocket persistence tests
 docs/
