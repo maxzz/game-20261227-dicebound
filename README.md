@@ -3,38 +3,42 @@
 A standalone, locally buildable edition of the pixel-art fantasy dice game. The game rules and browser interface match the hosted prototype; the local HTTP/WebSocket server is newly authored for this archive.
 
 ## Requirements
-- Node.js **22 or newer**, with npm
+- Node.js **22.12 or newer**
+- **pnpm** 10 or newer
 - A modern desktop or mobile browser
 - Internet access for the first dependency installation only
 
-No Higgsfield credentials, API keys, Cloudflare account, Bun installation, or AI generation calls are required for local play. Fonts and image assets are included. Node/npm themselves and cross-platform node_modules are not bundled.
+No Higgsfield credentials, API keys, Cloudflare account, Bun installation, or AI generation calls are required for local play. Fonts and image assets are included. Node/pnpm themselves and cross-platform node_modules are not bundled.
 
 ## Quick start
 Open this folder in your IDE, then run:
 
 ```sh
-npm ci
-npm run dev
+pnpm install
+pnpm dev
 ```
 
-Open **http://localhost:3000**. Keep the terminal running. Stop with Ctrl+C.
+Open **http://localhost:5173**. Keep the terminal running. Stop with Ctrl+C.
 
-`npm run dev` builds and starts the game; it is not a hot-reload watcher. After editing TypeScript, stop it and run the command again.
+`pnpm dev` starts the Vite client on port 5173 and the game server on port 3000. Vite proxies `/ws` to the game server and reloads the browser when client files change.
 
 ## Other commands
 
 ```sh
-npm run build    # Type-check, emit readable JS + source maps, copy public assets
-npm start        # Start the already-built game
-npm test         # Build, then run rules and real local-server tests
-npm audit        # Dependency advisory check
+pnpm build      # Type-check, Vite-build the client, emit server JS + source maps
+pnpm start      # Start the already-built game at http://localhost:3000
+pnpm preview    # Build, then start the production server
+pnpm test       # Build, then run rules and real local-server tests
+pnpm audit      # Dependency advisory check
 ```
 
-`package-lock.json` pins dependencies. Output is in `dist/`. Nothing is minified.
+`pnpm-lock.yaml` pins dependencies. Client output is in `dist/public/`; the server and game rules emit to `dist/`. Client bundles are unminified.
 
 ## Folder map
 
 ```text
+index.html                Vite HTML entry
+vite.config.ts            Vite client build and dev-server proxy
 src/
   game.ts                 Authoritative combat rules
   client.ts               Browser UI, input and action planning
@@ -47,12 +51,11 @@ src/
     boss.json
     branding.json         Exact branding brief and composition settings
 public/
-  index.html
   style.css
   assets/                 Ready-to-use game sprites, background, icon and covers
   fonts/                  Bundled fonts and licenses
 assets-originals/         Original generated images, including both cover candidates
-scripts/build.mjs
+scripts/dev.mjs
 scripts/prepare-sprites.py
 scripts/verify-package.mjs
 tests/                    Rules and HTTP/WebSocket persistence tests
@@ -70,8 +73,8 @@ Saves are JSON files in `data/`, created at runtime. A page reload reconnects to
 Use `?room=my-test` to open a named room in multiple tabs. The first player owns the solo game; other identities spectate. To test a spectator, use a separate browser profile or private window. `PORT` and `DATA_DIR` environment variables change the listening port and save location.
 
 Examples:
-- macOS/Linux: `PORT=3001 npm start`
-- PowerShell: `$env:PORT=3001; npm start`
+- macOS/Linux: `PORT=3001 pnpm start`
+- PowerShell: `$env:PORT=3001; pnpm start`
 
 ## Local development security
 The server binds only to `127.0.0.1`. Player IDs are local development identities, not authenticated accounts. Do not expose this server to the public Internet without adding authentication, authorization, rate limits, and appropriate hosting protections. No production secrets are included.

@@ -23,13 +23,20 @@ import {
 
 type State = ReturnType<typeof setup>;
 type Room = { state: State; clients: Map<WebSocket, string> };
+function isLoopbackHost(value: string) {
+  const hostname = value.replace(/:\d+$/, "").replace(/^\[|\]$/g, "").toLowerCase();
+  return hostname === "localhost" || hostname === "127.0.0.1" || hostname === "::1";
+}
 export function createGameServer(
   options: { dataDir?: string; publicDir?: string } = {},
 ): Server {
   const dataDir = resolve(options.dataDir ?? "data");
+  const here = dirname(fileURLToPath(import.meta.url));
   const publicDir = resolve(
     options.publicDir ??
-      resolve(dirname(fileURLToPath(import.meta.url)), "public"),
+      (existsSync(resolve(here, "public"))
+        ? resolve(here, "public")
+        : resolve(here, "../dist/public")),
   );
   mkdirSync(dataDir, { recursive: true });
   const rooms = new Map<string, Room>();
@@ -108,7 +115,8 @@ export function createGameServer(
     const host = req.headers.host ?? "";
     if (req.headers.origin) {
       try {
-        if (new URL(req.headers.origin).host !== host) {
+        const originHost = new URL(req.headers.origin).host;
+        if (originHost !== host && !(isLoopbackHost(originHost) && isLoopbackHost(host))) {
           socket.end("HTTP/1.1 403 Forbidden\r\n\r\n");
           return;
         }

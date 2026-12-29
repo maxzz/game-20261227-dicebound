@@ -1,6 +1,6 @@
 """Optional: recreate transparent game sprites from bundled image originals.
 Install Pillow first: python -m pip install pillow
-Not required for npm builds: processed PNGs already ship in public/assets.
+Not required for pnpm builds: processed PNGs already ship in public/assets.
 """
 from pathlib import Path
 from PIL import Image
